@@ -1,0 +1,79 @@
+# Personal Finance Tracker - Week 4 Project
+# Developed using Python 3
+
+# --------------------------------------------------------------------
+# No external packages are required.
+# The project uses only Python's standard library modules.
+# This ensures maximum compatibility and ease of setup.
+# --------------------------------------------------------------------
+
+# json
+# Purpose:
+#   - To store expense data persistently in JSON format.
+#   - Allows reading, writing, and updating structured expense records.
+#   - Provides human-readable and machine-friendly storage.
+# Usage in project:
+#   - Saving new expenses
+#   - Loading expenses at program startup
+#   - Exporting and importing data for reports and backups
+
+# os
+# Purpose:
+#   - Interact with the operating system for file and folder management.
+#   - Check if files/folders exist, create backup and export directories.
+#   - Ensures the program works cross-platform (Windows, Linux, macOS).
+# Usage in project:
+#   - Verifying existence of 'data/', 'backup/', 'exports/' directories
+#   - Handling file paths dynamically to avoid hardcoding
+#   - Deleting or renaming files for backup purposes
+
+# datetime
+# Purpose:
+#   - Validate and manipulate dates in expense entries.
+#   - Ensures correct date format (YYYY-MM-DD).
+#   - Enables date-based filtering and reporting (monthly summaries, trends).
+# Usage in project:
+#   - Validating user input for expense dates
+#   - Sorting or categorizing expenses by month or year
+#   - Generating time-based reports
+
+# sys
+# Purpose (optional):
+#   - For command-line arguments or system-level operations.
+#   - Allows for graceful program exit and enhanced error handling.
+# Usage in project:
+#   - Handling unexpected errors
+#   - Potential extension for CLI automation
+
+# shutil
+# Purpose (optional):
+#   - Provides functions to copy, move, and delete files.
+#   - Used for backup and restore functionality.
+# Usage in project:
+#   - Creating backup copies of 'expenses.json'
+#   - Restoring previous versions if data corruption occurs
+
+# Optional future enhancements:
+#   - matplotlib or seaborn for graphical visualizations of expenses (bar charts, line trends)
+#   - pandas for advanced data processing and CSV/Excel exports
+#   - pytest for automated testing of functions and modules
+#   - GUI integration using Tkinter or PyQt for a more user-friendly interface
+
+# Best Practices Followed in Project:
+#   - Modular code structure using classes and functions
+#   - Robust error handling for file operations and user input
+#   - Persistent data storage to prevent data loss
+#   - Input validation for dates, amounts, and categories
+#   - Clear console-based menu for easy navigation
+
+# --------------------------------------------------------------------
+# Summary:
+# This project demonstrates:
+#   - File handling using JSON and optional CSV exports
+#   - Error management using try-except blocks
+#   - Data persistence across program runs
+#   - Input validation and user-friendly interaction
+#   - Modular, maintainable, and scalable Python code
+#
+# No external libraries are required for core functionality.
+# --------------------------------------------------------------------

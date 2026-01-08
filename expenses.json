@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "date": "2026-01-08",
+        "category": "Food",
+        "amount": 250,
+        "description": "Lunch at cafe"
+    },
+    {
+        "id": 2,
+        "date": "2026-01-07",
+        "category": "Transport",
+        "amount": 100,
+        "description": "Bus ticket"
+    },
+    {
+        "id": 3,
+        "date": "2026-01-06",
+        "category": "Shopping",
+        "amount": 1200,
+        "description": "Clothes"
+    }
+]
